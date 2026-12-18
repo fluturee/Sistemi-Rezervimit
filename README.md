@@ -93,3 +93,12 @@ Sistemi-Rezervimit/
 ├── README.md     # dokumentimi
 └── .gitignore    # skedarët që nuk ngarkohen në GitHub (.exe, build, etj.)
 ```
+
+---
+
+## 🛠️ Mjetet e përdorura
+
+- **C++** – gjuha e programimit
+- **Git** – kontrolli i versioneve (commit, branch, merge)
+- **GitHub** – repository i përbashkët, pull requests dhe code review
+- **Visual Studio Code** – editori i kodit
