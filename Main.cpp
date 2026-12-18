@@ -70,8 +70,32 @@ void showMovies() {
 }
 
 // Elmir - branch: feature/ticket-booking
-void bookTicket() {
-    cout << "[bookTicket] Ende nuk eshte implementuar.\n";
+    void bookTicket() {
+    if (filmiZgjedhur == "Nuk ka zgjedhje") {
+        cout << "Zgjidhni fillimisht nje film (opsioni 1).\n";
+        return;
+    }
+    if (statusiIm == KONFIRMUAR) {
+        cout << "Rezervimi per \"" << filmiZgjedhur << "\" eshte konfirmuar tashme.\n";
+        return;
+    }
+    if (statusiIm == NE_PROCES) {
+        cout << "Keni tashme nje rezervim ne proces. Konfirmojeni me opsionin 3.\n";
+        return;
+    }
+
+    int bileta;
+    cout << "Sa bileta deshironi per \"" << filmiZgjedhur << "\" (1-10)? ";
+    if (!(cin >> bileta) || bileta < 1 || bileta > 10) {
+        cin.clear();
+        cin.ignore(1000, '\n');
+        cout << "Numer i pavlefshem biletash.\n";
+        return;
+    }
+
+    statusiIm = NE_PROCES;
+    cout << "U rezervuan " << bileta << " bileta. Statusi: Ne proces.\n";
+    cout << "Per ta perfunduar, konfirmoni rezervimin (opsioni 3).\n";
 }
 
 // Ensar - branch: feature/confirm-booking
