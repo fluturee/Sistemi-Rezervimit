@@ -69,12 +69,12 @@ void showMovies() {
     cout << "[showMovies] Ende nuk eshte implementuar.\n";
 }
 
-// Ensar - branch: feature/ticket-booking
+// Elmir - branch: feature/ticket-booking
 void bookTicket() {
     cout << "[bookTicket] Ende nuk eshte implementuar.\n";
 }
 
-// Elmir - branch: feature/confirm-booking
+// Ensar - branch: feature/confirm-booking
 void confirmBooking() {
     cout << "[confirmBooking] Ende nuk eshte implementuar.\n";
 }
