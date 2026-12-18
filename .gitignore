@@ -1,0 +1,28 @@
+# Skedaret e kompiluar
+*.exe
+*.o
+*.obj
+*.out
+a.out
+Main
+
+# Visual Studio / VS Code / CLion / Code::Blocks
+.vs/
+.vscode/
+.idea/
+x64/
+Debug/
+Release/
+build/
+cmake-build-*/
+bin/
+obj/
+*.sln
+*.vcxproj*
+*.cbp
+*.layout
+*.depend
+
+# Skedaret e sistemit
+.DS_Store
+Thumbs.db
