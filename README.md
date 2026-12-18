@@ -28,8 +28,8 @@ Statusi i rezervimit ruhet me `enum StatusiRezervimit { ASGJE, NE_PROCES, KONFIR
 |---|---|---|---|
 | Flutra | Team Lead / Setup | `feature/menu-and-setup` | `enum`, variablat globale, deklarimet, `main()`, README, `.gitignore` |
 | Elton | Movies Module | `feature/movies-list` | `showMovies()` |
-| Ensar | Booking Logic | `feature/ticket-booking` | `bookTicket()` |
-| Elmir | Confirmation & QA | `feature/confirm-booking` | `confirmBooking()`, testimi |
+| Elmir | Booking Logic | `feature/ticket-booking` | `bookTicket()` |
+| Ensar | Confirmation & QA | `feature/confirm-booking` | `confirmBooking()`, testimi |
 
 ---
 
