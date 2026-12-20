@@ -100,5 +100,31 @@ void showMovies() {
 
 // Ensar - branch: feature/confirm-booking
 void confirmBooking() {
-    cout << "[confirmBooking] Ende nuk eshte implementuar.\n";
+    if (statusiIm == ASGJE) {
+        cout << "Nuk keni asnje rezervim per te konfirmuar. Rezervoni fillimisht (opsioni 2).\n";
+        return;
+    }
+    if (statusiIm == KONFIRMUAR) {
+        cout << "Rezervimi per \"" << filmiZgjedhur << "\" eshte konfirmuar tashme.\n";
+        return;
+    }
+
+    char pergjigja;
+    cout << "A deshironi ta konfirmoni rezervimin per \"" << filmiZgjedhur << "\"? (p/j): ";
+    if (!(cin >> pergjigja)) {
+        cin.clear();
+        cin.ignore(1000, '\n');
+        cout << "Pergjigje e pavlefshme.\n";
+        return;
+    }
+
+    if (pergjigja == 'p' || pergjigja == 'P') {
+        statusiIm = KONFIRMUAR;
+        cout << "Rezervimi u konfirmua me sukses! Shijojeni filmin \"" << filmiZgjedhur << "\".\n";
+    } else if (pergjigja == 'j' || pergjigja == 'J') {
+        statusiIm = ASGJE;
+        cout << "Rezervimi u anulua.\n";
+    } else {
+        cout << "Pergjigje e pavlefshme. Shkruani 'p' per po ose 'j' per jo.\n";
+    }
 }
