@@ -65,10 +65,44 @@ int main() {
 // =====================================================================
 
 // Elton - branch: feature/movies-list
-void showMovies() {
-    cout << "[showMovies] Ende nuk eshte implementuar.\n";
-}
 
+void showMovies() {
+    const int NR_FILMAVE = 5;
+    string filmat[NR_FILMAVE] = {
+        "Avatar: Fire and Ash",
+        "Oppenheimer",
+        "Inside Out 2",
+        "Dune: Part Two",
+        "Interstellar"
+    };
+
+    cout << "\n----- FILMAT NE SHFAQJE -----\n";
+    for (int i = 0; i < NR_FILMAVE; i++) {
+        cout << i + 1 << ". " << filmat[i] << "\n";
+    }
+    cout << "0. Kthehu ne meny\n";
+    cout << "Zgjidhni filmin (0-" << NR_FILMAVE << "): ";
+
+    int nr;
+    if (!(cin >> nr) || nr < 0 || nr > NR_FILMAVE) {
+        cin.clear();
+        cin.ignore(1000, '\n');
+        cout << "Zgjedhje e pavlefshme e filmit.\n";
+        return;
+    }
+    if (nr == 0) {
+        return;
+    }
+
+    if (statusiIm == NE_PROCES && filmat[nr - 1] != filmiZgjedhur) {
+        cout << "Rezervimi per \"" << filmiZgjedhur << "\" u anulua sepse ndryshuat filmin.\n";
+    }
+    if (filmat[nr - 1] != filmiZgjedhur) {
+        statusiIm = ASGJE;
+    }
+    filmiZgjedhur = filmat[nr - 1];
+    cout << "Zgjodhet filmin: " << filmiZgjedhur << "\n";
+}
 // Elmir - branch: feature/ticket-booking
     void bookTicket() {
     if (filmiZgjedhur == "Nuk ka zgjedhje") {
