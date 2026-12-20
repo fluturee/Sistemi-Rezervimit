@@ -26,7 +26,7 @@ Statusi i rezervimit ruhet me `enum StatusiRezervimit { ASGJE, NE_PROCES, KONFIR
 
 | Anëtari | Roli | Branch-i | Pjesa e kodit |
 |---|---|---|---|
-| Flutra | Team Lead / Setup | `feature/menu-and-setup` | `enum`, variablat globale, deklarimet, `main()`, README, `.gitignore` |
+| Fluture | Team Lead / Setup | `feature/menu-and-setup` | `enum`, variablat globale, deklarimet, `main()`, README, `.gitignore` |
 | Elton | Movies Module | `feature/movies-list` | `showMovies()` |
 | Elmir | Booking Logic | `feature/ticket-booking` | `bookTicket()` |
 | Ensar | Confirmation & QA | `feature/confirm-booking` | `confirmBooking()`, testimi |
